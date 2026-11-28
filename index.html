@@ -1,14 +1,86 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
-	<meta name="description" content="about me">
-	<meta name="author" content="thai2805">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061014">
+  <meta name="description" content="Thai 2805 — một góc nhỏ trên Internet.">
+  <title>Thai 2805 — Just me</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="generator">
-	<img src="main-bg.jpg" alt="idea" height="100%">
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-cyan"></div>
+  <div class="orb orb-orange"></div>
+
+  <main class="page-shell">
+    <nav class="topbar" aria-label="Điều hướng">
+      <a class="brand" href="./" aria-label="Trang chủ">
+        <span class="brand-mark">T</span>
+        <span>THAI<span class="brand-muted">/</span>2805</span>
+      </a>
+      <span class="availability"><i></i> online somewhere</span>
+    </nav>
+
+    <section class="identity-card">
+      <div class="card-glow"></div>
+      <div class="avatar-wrap">
+        <span class="orbit orbit-one"></span>
+        <span class="orbit orbit-two"></span>
+        <img class="avatar" src="main-bg.jpg" alt="Avatar của Thai 2805">
+      </div>
+
+      <div class="identity-copy">
+        <p class="eyebrow"><span>01</span> PERSONAL SIGNAL</p>
+        <h1>Xin chào, tôi là <em>Thai.</em></h1>
+        <p class="intro">Một người thích công nghệ, những ý tưởng mới và những trận bida hay.</p>
+        <div class="tags" aria-label="Sở thích">
+          <span>technology</span>
+          <span>ideas</span>
+          <span>billiards</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="lower-grid">
+      <article class="glass-panel about-panel">
+        <p class="eyebrow"><span>02</span> A LITTLE ABOUT ME</p>
+        <p class="about-text">Đây là một góc nhỏ để lưu lại vài điều tôi đang quan tâm, đang xây dựng và đang khám phá.</p>
+        <div class="mini-facts">
+          <div><span class="fact-label">mood</span><strong>curious</strong></div>
+          <div><span class="fact-label">currently</span><strong>building</strong></div>
+          <div><span class="fact-label">favorite mode</span><strong>dark</strong></div>
+        </div>
+      </article>
+
+      <article class="glass-panel links-panel">
+        <p class="eyebrow"><span>03</span> FIND ME</p>
+        <a class="link-row" href="https://github.com/thai2805" target="_blank" rel="noreferrer">
+          <span class="link-icon">↗</span>
+          <span><small>code & experiments</small>GitHub</span>
+          <b>↗</b>
+        </a>
+        <a class="link-row" href="https://thai2805.github.io/test/" target="_blank" rel="noreferrer">
+          <span class="link-icon">◈</span>
+          <span><small>my current playground</small>ABB Billiards</span>
+          <b>↗</b>
+        </a>
+      </article>
+    </section>
+
+    <footer>
+      <span>THAI 2805 / PERSONAL NODE</span>
+      <span class="footer-line"></span>
+      <span>made with curiosity</span>
+    </footer>
+  </main>
+  <script>
+    document.addEventListener('pointermove', (event) => {
+      const x = (event.clientX / window.innerWidth - 0.5) * 2;
+      const y = (event.clientY / window.innerHeight - 0.5) * 2;
+      document.documentElement.style.setProperty('--mx', x.toFixed(3));
+      document.documentElement.style.setProperty('--my', y.toFixed(3));
+    });
+  </script>
 </body>
 </html>
